@@ -1,0 +1,21 @@
+# Prepared for review. Creating this service incurs DigitalOcean charges.
+name: nakshatra-personal-site
+region: lon
+services:
+  - name: website
+    github:
+      repo: blackdoc3/nakshatrapardeshi.com
+      branch: codex/next-generation-launch
+      deploy_on_push: false
+    source_dir: /launch
+    dockerfile_path: Dockerfile
+    http_port: 8080
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-0.5gb
+    health_check:
+      http_path: /
+    routes:
+      - path: /
+alerts:
+  - rule: DEPLOYMENT_FAILED
+  - rule: DOMAIN_FAILED
