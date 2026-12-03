@@ -1,6 +1,11 @@
 # Owner approved US$5/month plus tax and excess bandwidth on 2 December 2026.
 name: goldfish-app
 region: lon
+domains:
+  - domain: www.nakshatrapardeshi.com
+    type: PRIMARY
+  - domain: nakshatrapardeshi.com
+    type: ALIAS
 services:
   - name: website
     github:
