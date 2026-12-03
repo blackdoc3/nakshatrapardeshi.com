@@ -1,5 +1,5 @@
-# Prepared for review. Creating this service incurs DigitalOcean charges.
-name: nakshatra-personal-site
+# Owner approved US$5/month plus tax and excess bandwidth on 2 December 2026.
+name: goldfish-app
 region: lon
 services:
   - name: website
@@ -8,7 +8,7 @@ services:
       branch: codex/next-generation-launch
       deploy_on_push: false
     source_dir: /launch
-    dockerfile_path: Dockerfile
+    dockerfile_path: launch/Dockerfile
     http_port: 8080
     instance_count: 1
     instance_size_slug: apps-s-1vcpu-0.5gb
