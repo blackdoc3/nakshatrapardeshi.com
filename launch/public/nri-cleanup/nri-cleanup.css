@@ -116,3 +116,10 @@ h3{font-size:1.35rem;line-height:1.18;letter-spacing:-.02em}
 .footer-links a:hover{background:var(--accent-soft)}
 @media(max-width:900px){.section-grid,.split-section,.intake-shell,.bento-grid,.bento-grid.two-column,.score-dashboard,.legal-grid{grid-template-columns:1fr}.intake-note{position:static}.choice-grid,.result-grid,.score-legend{grid-template-columns:1fr}.hero{padding-top:3rem}.hero h1{max-width:100%}.score-safety-note{margin-top:.5rem}}
 @media(max-width:560px){main,.site-footer,.nav{width:min(100% - 22px,1120px)}.nav{align-items:flex-start}.brand-text{font-size:.92rem}.nav-links{justify-content:flex-end;font-size:.82rem}.hero-copy,.status-card,.tile,.contact-card,.form-card,.intake-note,.result-card,.legal-card{border-radius:22px}.form-section{padding:.9rem}.choice{padding:.65rem}.form-actions .button,.hero-actions .button,.contact-links a{width:100%}.score-gauge{width:min(205px,100%)}.score-dashboard{gap:1rem}.footer-links a{width:100%}}
+
+/* Match the portfolio's navigation opt-in when entering or leaving this page. */
+@view-transition{navigation:auto}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
